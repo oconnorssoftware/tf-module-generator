@@ -65,8 +65,8 @@ Generates:
 
 MIT - Use freely, modify as needed
 
+**GitHub:** https://github.com/oconnorssoftware/tf-module-generator
+
 ---
 
-**Built by:** [Your Name]
-**Twitter:** [@yourhandle]
-**GitHub:** [your-github]
+**Built by:** O'Connor's Software
